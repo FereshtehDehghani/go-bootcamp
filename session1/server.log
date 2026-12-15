@@ -1,0 +1,5 @@
+{"level":"INFO","service":"auth","message":"User logged in"}
+{"level":"ERROR","service":"payment","message":"Database timeout"}
+{"level":"INFO","service":"billing","message":"Invoice generated"}
+{"level":"ERROR","service":"auth","message":"Invalid token signature"}
+{"level":"ERROR","service":"payment","message":"Stripe API rate limit"}
