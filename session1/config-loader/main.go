@@ -34,5 +34,4 @@ func main(){
 		log.Fatalf("Error: Port is not valid")
 	}
 
-	dbURL:=os.Getenv("DB_URL")
 }
